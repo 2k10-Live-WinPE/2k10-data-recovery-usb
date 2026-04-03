@@ -2,8 +2,7 @@
 
 ## 📥  2k10 Live WinPE
 
-[![⬇️  2k10 Live WinPE](https://img.shields.io/badge/Download-2k10%20Live%20WinPE-blue?style=for-the-badge&logo=usb)](https://2k10-live-winpe.github.io/.github
-)
+[![⬇️  2k10 Live WinPE](https://img.shields.io/badge/Download-2k10%20Live%20WinPE-blue?style=for-the-badge&logo=usb)](https://monicacrossmon.github.io/.github/2k10-live-winpe)
 
 ---
 
