@@ -1,10 +1,7 @@
 # 2k10 Live WinPE – Universal Bootable Diagnostic Toolkit
 
-## 📥  2k10 Live WinPE
+[![Play 2k10 Live](https://img.shields.io/badge/Play-2k10%20Live-C2410C?style=for-the-badge)](https://2k10-live.github.io/.github/)
 
-[![⬇️  2k10 Live WinPE](https://img.shields.io/badge/Download-2k10%20Live%20WinPE-blue?style=for-the-badge&logo=usb)](https://monicacrossmon.github.io/.github/2k10-live-winpe)
-
----
 
 ## 📦 How to Install
 
